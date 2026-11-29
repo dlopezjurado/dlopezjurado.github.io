@@ -1,7 +1,7 @@
 **[Read in English](README.md)**
 
 <p align="center">
-  <a href="https://dlopezjurado.github.io/"><img src="readme-marca-dlj.svg" alt="Daniel López Jurado. +Imagina, +Investiga, +Innova... CREA" width="430"></a>
+  <a href="https://dlopezjurado.github.io/"><img src="assets/readme/readme-marca-dlj.svg" alt="Daniel López Jurado. +Imagina, +Investiga, +Innova... CREA" width="430"></a>
 </p>
 
 # Laboratorio de Daniel López Jurado
@@ -10,11 +10,11 @@
 
 Paneles y experimentos interactivos que nacen de preguntas del aula, de mi trabajo técnico y de las ganas de entender mejor las cosas.
 
-[![DEMO · ABRIR WEB](readme-demo.svg)](https://dlopezjurado.github.io/)
-[![LABORATORIO · EXPLORAR](readme-lab.svg)](https://dlopezjurado.github.io/paneles/)
-[![DESCARGAS · HTML AUTÓNOMO](readme-download.svg)](#descargas)
-[![PANELES · CC BY-NC-SA 4.0](readme-license.svg)](https://dlopezjurado.github.io/permisos.html)
-[![CONTACTO · CONVERSEMOS](readme-contacto.svg)](https://dlopezjurado.github.io/#contacto)
+[![DEMO · ABRIR WEB](assets/readme/es/readme-demo.svg)](https://dlopezjurado.github.io/)
+[![LABORATORIO · EXPLORAR](assets/readme/es/readme-lab.svg)](https://dlopezjurado.github.io/paneles/)
+[![DESCARGAS · HTML AUTÓNOMO](assets/readme/es/readme-download.svg)](#descargas)
+[![PANELES · CC BY-NC-SA 4.0](assets/readme/es/readme-license.svg)](https://dlopezjurado.github.io/permisos.html)
+[![CONTACTO · CONVERSEMOS](assets/readme/es/readme-contacto.svg)](https://dlopezjurado.github.io/#contacto)
 
 **[Ver la web](https://dlopezjurado.github.io/) · [Probar los paneles](https://dlopezjurado.github.io/paneles/) · [Comentar o consultar](https://github.com/dlopezjurado/dlopezjurado.github.io/discussions) · [Recibir avisos](https://dlopezjurado.github.io/avisos.html)**
 
@@ -59,13 +59,13 @@ Las versiones nuevas mantienen la dirección del panel. Esta tabla se revisa al 
 <a id="construido-con"></a>
 ## 🧰 Construido con · Built with
 
-[![HTML5 · ESTRUCTURA](readme-html.svg)](https://developer.mozilla.org/es/docs/Web/HTML)
-[![CSS3 · PRESENTACIÓN](readme-css.svg)](https://developer.mozilla.org/es/docs/Web/CSS)
-[![JAVASCRIPT · INTERACCIÓN](readme-js.svg)](https://developer.mozilla.org/es/docs/Web/JavaScript)
-[![THREE.JS · ESCENAS 3D](readme-three.svg)](https://threejs.org/)
-[![WEBGL · GRÁFICOS](readme-webgl.svg)](https://developer.mozilla.org/es/docs/Web/API/WebGL_API)
-[![VANTA.JS · FONDOS](readme-vanta.svg)](https://www.vantajs.com/)
-[![GITHUB PAGES · PUBLICACIÓN](readme-pages.svg)](https://pages.github.com/)
+[![HTML5 · ESTRUCTURA](assets/readme/es/readme-html.svg)](https://developer.mozilla.org/es/docs/Web/HTML)
+[![CSS3 · PRESENTACIÓN](assets/readme/es/readme-css.svg)](https://developer.mozilla.org/es/docs/Web/CSS)
+[![JAVASCRIPT · INTERACCIÓN](assets/readme/es/readme-js.svg)](https://developer.mozilla.org/es/docs/Web/JavaScript)
+[![THREE.JS · ESCENAS 3D](assets/readme/es/readme-three.svg)](https://threejs.org/)
+[![WEBGL · GRÁFICOS](assets/readme/es/readme-webgl.svg)](https://developer.mozilla.org/es/docs/Web/API/WebGL_API)
+[![VANTA.JS · FONDOS](assets/readme/es/readme-vanta.svg)](https://www.vantajs.com/)
+[![GITHUB PAGES · PUBLICACIÓN](assets/readme/es/readme-pages.svg)](https://pages.github.com/)
 
 - **HTML, CSS y JavaScript:** estructura, presentación e interacción.
 - **Three.js y WebGL:** representación 3D donde el experimento la necesita.
@@ -145,7 +145,7 @@ Si encuentras un error, indica **panel, dispositivo, navegador y pasos para repr
 
 **Daniel López Jurado · Autoría y dirección del proyecto.**
 
-[![PANELES · CC BY-NC-SA 4.0](readme-license.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+[![PANELES · CC BY-NC-SA 4.0](assets/readme/es/readme-license.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 Los contenidos y el código propios de los paneles se identifican bajo **CC BY-NC-SA 4.0**: reconocimiento de autoría, uso no comercial y adaptaciones bajo la misma licencia. Consulta los avisos de cada archivo para conocer su alcance.
 
@@ -156,10 +156,10 @@ Los proyectos se desarrollan con asistencia de IA y revisión del autor. Son her
 <a id="contacto"></a>
 ## 🤝 Contacto
 
-[![CONTACTO · CONVERSEMOS](readme-contacto.svg)](https://dlopezjurado.github.io/#contacto)
-[![LINKEDIN · DANIEL](readme-linkedin.svg)](https://www.linkedin.com/in/daniellopezjurado/)
-[![INSTAGRAM · IMAGEN Y VIAJES](readme-instagram.svg)](https://www.instagram.com/dlopezjurado.lab/)
-[![X · FOTODANIMOTO](readme-x.svg)](https://x.com/FotoDaniMoto)
+[![CONTACTO · CONVERSEMOS](assets/readme/es/readme-contacto.svg)](https://dlopezjurado.github.io/#contacto)
+[![LINKEDIN · DANIEL](assets/readme/es/readme-linkedin.svg)](https://www.linkedin.com/in/daniellopezjurado/)
+[![INSTAGRAM · IMAGEN Y VIAJES](assets/readme/es/readme-instagram.svg)](https://www.instagram.com/dlopezjurado.lab/)
+[![X · FOTODANIMOTO](assets/readme/es/readme-x.svg)](https://x.com/FotoDaniMoto)
 
 [Recibir avisos de nuevos experimentos](https://dlopezjurado.github.io/avisos.html) · [Autoría y permisos](https://dlopezjurado.github.io/permisos.html)
 
