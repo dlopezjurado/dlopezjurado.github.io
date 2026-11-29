@@ -1,17 +1,25 @@
-# Daniel López Jurado’s Lab
-
 **[Leer en español](README.es.md)**
 
-<p align="center"><a href="https://dlopezjurado.github.io/"><img src="readme-marca-dlj.svg" alt="Daniel López Jurado. +Imagina, +Investiga, +Innova... CREA" width="430"></a></p>
+<p align="center">
+  <a href="https://dlopezjurado.github.io/"><img src="assets/readme/readme-marca-dlj.svg" alt="Daniel López Jurado. +Imagina, +Investiga, +Innova... CREA" width="430"></a>
+</p>
+
+# Daniel López Jurado’s Lab
 
 **A place to explore and share what I learn.**
 
 These interactive experiments grow out of classroom questions, my technical work, and the simple urge to understand things better. The website and panels are currently in Spanish.
 
-[Visit the website](https://dlopezjurado.github.io/) · [Explore the Lab](https://dlopezjurado.github.io/paneles/) · [Join a discussion](https://github.com/dlopezjurado/dlopezjurado.github.io/discussions) · [Get updates](https://dlopezjurado.github.io/avisos.html)
+[![DEMO · OPEN WEBSITE](assets/readme/en/readme-demo.svg)](https://dlopezjurado.github.io/)
+[![LAB · EXPLORE](assets/readme/en/readme-lab.svg)](https://dlopezjurado.github.io/paneles/)
+[![DOWNLOADS · STANDALONE HTML](assets/readme/en/readme-download.svg)](#downloads-and-offline-use)
+[![PANELS · CC BY-NC-SA 4.0](assets/readme/en/readme-license.svg)](https://dlopezjurado.github.io/permisos.html)
+[![CONTACT · GET IN TOUCH](assets/readme/en/readme-contacto.svg)](https://dlopezjurado.github.io/#contacto)
+
+**[Visit the website](https://dlopezjurado.github.io/) · [Explore the Lab](https://dlopezjurado.github.io/paneles/) · [Join a discussion](https://github.com/dlopezjurado/dlopezjurado.github.io/discussions) · [Get updates](https://dlopezjurado.github.io/avisos.html)**
 
 <details>
-<summary>Contents</summary>
+<summary>📑 Contents</summary>
 
 - [About the project](#about-the-project)
 - [Published experiments](#published-experiments)
@@ -27,7 +35,8 @@ These interactive experiments grow out of classroom questions, my technical work
 
 </details>
 
-## About the project
+<a name="about-the-project"></a>
+## 🔎 About the project
 
 I’m Daniel López Jurado. I trained as a surveying engineer and teach vocational courses in civil engineering and construction. I enjoy finding ways to explain things that are harder to understand from a formula or a static drawing alone.
 
@@ -35,7 +44,10 @@ The Lab is a place to **observe, manipulate, and compare**. It starts with mathe
 
 Open an experiment, try something, and see what question it leads to.
 
-## Published experiments
+[Back to top ↑](#daniel-lópez-jurados-lab)
+
+<a name="published-experiments"></a>
+## 🧪 Published experiments
 
 | Panel | Version | What to explore | Links |
 |---|---|---|---|
@@ -44,7 +56,16 @@ Open an experiment, try something, and see what question it leads to.
 
 Updates keep each panel at the same address. This table is updated whenever an experiment is published or revised.
 
-## Built with
+<a name="built-with"></a>
+## 🧰 Built with
+
+[![HTML5 · STRUCTURE](assets/readme/en/readme-html.svg)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3 · PRESENTATION](assets/readme/en/readme-css.svg)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JAVASCRIPT · INTERACTION](assets/readme/en/readme-js.svg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![THREE.JS · 3D SCENES](assets/readme/en/readme-three.svg)](https://threejs.org/)
+[![WEBGL · GRAPHICS](assets/readme/en/readme-webgl.svg)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API)
+[![VANTA.JS · BACKGROUNDS](assets/readme/en/readme-vanta.svg)](https://www.vantajs.com/)
+[![GITHUB PAGES · HOSTING](assets/readme/en/readme-pages.svg)](https://pages.github.com/)
 
 - **[HTML](https://developer.mozilla.org/en-US/docs/Web/HTML), [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS), and [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)** for structure, presentation, and interaction.
 - **[Three.js](https://threejs.org/) and [WebGL](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API)** for the experiments that use 3D graphics.
@@ -53,7 +74,8 @@ Updates keep each panel at the same address. This table is updated whenever an e
 
 Each panel uses the libraries it needs. Third-party data, images, and tools are credited in the relevant resource.
 
-## Getting started
+<a name="getting-started"></a>
+## 🚀 Getting started
 
 ### Requirements
 
@@ -63,7 +85,8 @@ Use a modern browser. For 3D scenes, the browser and device need WebGL support. 
 
 You can open a panel from the website or save its HTML file to use on your computer. There is no app to install, account to create, or command to run.
 
-## How to use the panels
+<a name="how-to-use-the-panels"></a>
+## 🖱️ How to use the panels
 
 1. Choose an experiment and select **Abrir panel** (Open panel).
 2. Try the controls and explore the help. In some panels, holding the pointer over a control opens an expanded visual explanation.
@@ -72,7 +95,10 @@ You can open a panel from the website or save its HTML file to use on your compu
 
 The panels are designed primarily for desktop and classroom use. Layout and controls on phones vary by experiment.
 
-## Downloads and offline use
+[Back to top ↑](#daniel-lópez-jurados-lab)
+
+<a name="downloads-and-offline-use"></a>
+## 📥 Downloads and offline use
 
 | File | Link |
 |---|---|
@@ -83,7 +109,8 @@ Each standalone HTML file contains the code, styles, graphics, branding, and cre
 
 Website links, comments, subscriptions, and other external services require Internet access. 3D rendering also depends on your browser and device.
 
-## Website structure
+<a name="website-structure"></a>
+## 🗂️ Website structure
 
 - **Inicio** (Home) introduces the site and links to its main areas.
 - **Laboratorio** (Lab) lists the experiments and their detail pages.
@@ -91,7 +118,8 @@ Website links, comments, subscriptions, and other external services require Inte
 - **Suscripción** (Subscribe) offers updates about new experiments.
 - **Descargas** (Downloads) contains standalone HTML editions.
 
-## Roadmap
+<a name="roadmap"></a>
+## 🧭 Roadmap
 
 - [x] Publish Aplanar la Tierra and Conversor de ángulos.
 - [x] Prepare standalone HTML editions with branding and credits.
@@ -103,15 +131,19 @@ Website links, comments, subscriptions, and other external services require Inte
 
 These are areas of work. I’ll announce new panels when they’re ready.
 
-## Feedback and suggestions
+<a name="feedback-and-suggestions"></a>
+## 💬 Feedback and suggestions
 
 Each experiment’s detail page links to its discussion. You can also use [GitHub Discussions](https://github.com/dlopezjurado/dlopezjurado.github.io/discussions).
 
 If you find a problem, tell me which panel you used, your device and browser, and how to reproduce it. If you have an idea, I’d love to know when you would use it. That context helps me improve the tools.
 
-## Author, sources, and licence
+<a name="author-sources-and-licence"></a>
+## ⚖️ Author, sources, and licence
 
 **Daniel López Jurado · Author and project lead.**
+
+[![PANELS · CC BY-NC-SA 4.0](assets/readme/en/readme-license.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 Original panel content and code are identified as [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). This allows sharing and adaptation with attribution for non-commercial use under the same licence. Check each file’s notices for the exact scope.
 
@@ -119,9 +151,13 @@ Third-party libraries, data, images, and other assets retain their own licences 
 
 I use AI tools in development and review the results myself. Each panel explains the simplifications and limits of the teaching tool.
 
-## Contact
+<a name="contact"></a>
+## 🤝 Contact
 
-[Contact](https://dlopezjurado.github.io/#contacto) · [LinkedIn](https://www.linkedin.com/in/daniellopezjurado/) · [Instagram](https://www.instagram.com/dlopezjurado.lab/) · [X](https://x.com/FotoDaniMoto)
+[![CONTACT · GET IN TOUCH](assets/readme/en/readme-contacto.svg)](https://dlopezjurado.github.io/#contacto)
+[![LINKEDIN · DANIEL](assets/readme/en/readme-linkedin.svg)](https://www.linkedin.com/in/daniellopezjurado/)
+[![INSTAGRAM · PHOTOGRAPHY & TRAVEL](assets/readme/en/readme-instagram.svg)](https://www.instagram.com/dlopezjurado.lab/)
+[![X · FOTODANIMOTO](assets/readme/en/readme-x.svg)](https://x.com/FotoDaniMoto)
 
 [Get updates](https://dlopezjurado.github.io/avisos.html) · [Authorship and permissions](https://dlopezjurado.github.io/permisos.html)
 
