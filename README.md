@@ -1,164 +1,128 @@
-<p align="center">
-  <a href="https://dlopezjurado.github.io/"><img src="readme-marca-dlj.svg" alt="Daniel López Jurado. +Imagina, +Investiga, +Innova... CREA" width="430"></a>
-</p>
+# Daniel López Jurado’s Lab
 
-# Laboratorio de Daniel López Jurado
+**[Leer en español](README.es.md)**
 
-**Un espacio para explorar y compartir lo aprendido.**
+<p align="center"><a href="https://dlopezjurado.github.io/"><img src="readme-marca-dlj.svg" alt="Daniel López Jurado. +Imagina, +Investiga, +Innova... CREA" width="430"></a></p>
 
-Paneles y experimentos interactivos que nacen de preguntas del aula, de mi trabajo técnico y de las ganas de entender mejor las cosas.
+**A place to explore and share what I learn.**
 
-[![DEMO · ABRIR WEB](readme-demo.svg)](https://dlopezjurado.github.io/)
-[![LABORATORIO · EXPLORAR](readme-lab.svg)](https://dlopezjurado.github.io/paneles/)
-[![DESCARGAS · HTML AUTÓNOMO](readme-download.svg)](#descargas)
-[![PANELES · CC BY-NC-SA 4.0](readme-license.svg)](https://dlopezjurado.github.io/permisos.html)
-[![CONTACTO · CONVERSEMOS](readme-contacto.svg)](https://dlopezjurado.github.io/#contacto)
+These interactive experiments grow out of classroom questions, my technical work, and the simple urge to understand things better. The website and panels are currently in Spanish.
 
-**[Ver la web](https://dlopezjurado.github.io/) · [Probar los paneles](https://dlopezjurado.github.io/paneles/) · [Comentar o consultar](https://github.com/dlopezjurado/dlopezjurado.github.io/discussions) · [Recibir avisos](https://dlopezjurado.github.io/avisos.html)**
+[Visit the website](https://dlopezjurado.github.io/) · [Explore the Lab](https://dlopezjurado.github.io/paneles/) · [Join a discussion](https://github.com/dlopezjurado/dlopezjurado.github.io/discussions) · [Get updates](https://dlopezjurado.github.io/avisos.html)
 
 <details>
-<summary>📑 Tabla de contenidos</summary>
+<summary>Contents</summary>
 
-- [Acerca del proyecto](#acerca-del-proyecto)
-- [Experimentos publicados](#experimentos-publicados)
-- [Construido con · Built with](#construido-con)
-- [Primeros pasos](#primeros-pasos)
-- [Uso](#uso)
-- [Descargas y uso sin conexión](#descargas)
-- [Estructura de la web](#estructura)
-- [Hoja de ruta · Roadmap](#roadmap)
-- [Comentarios y propuestas](#comentarios)
-- [Autoría, fuentes y licencia](#licencia)
-- [Contacto](#contacto)
+- [About the project](#about-the-project)
+- [Published experiments](#published-experiments)
+- [Built with](#built-with)
+- [Getting started](#getting-started)
+- [How to use the panels](#how-to-use-the-panels)
+- [Downloads and offline use](#downloads-and-offline-use)
+- [Website structure](#website-structure)
+- [Roadmap](#roadmap)
+- [Feedback and suggestions](#feedback-and-suggestions)
+- [Author, sources, and licence](#author-sources-and-licence)
+- [Contact](#contact)
 
 </details>
 
-<a id="acerca-del-proyecto"></a>
-## 🔎 Acerca del proyecto
+## About the project
 
-Soy Daniel López Jurado, profesor de Construcciones Civiles y Edificación e Ingeniero Técnico en Topografía. Me gusta buscar maneras de explicar aquello que, visto solo en una fórmula o en un dibujo fijo, cuesta un poco más entender.
+I’m Daniel López Jurado. I trained as a surveying engineer and teach vocational courses in civil engineering and construction. I enjoy finding ways to explain things that are harder to understand from a formula or a static drawing alone.
 
-En este Laboratorio comparto recursos para **observar, manipular y comparar**. Empezamos por matemáticas, topografía y cartografía; el espacio irá creciendo con nuevos experimentos y con otras formas de compartir lo aprendido.
+The Lab is a place to **observe, manipulate, and compare**. It starts with mathematics, surveying, and cartography and will grow with new experiments and other ways to share what I learn.
 
-La idea es sencilla: abrir el recurso, probar algo y hacerse una nueva pregunta.
+Open an experiment, try something, and see what question it leads to.
 
-[Volver arriba ↑](#laboratorio-de-daniel-lópez-jurado)
+## Published experiments
 
-<a id="experimentos-publicados"></a>
-## 🧪 Experimentos publicados
-
-| Panel | Versión | Qué puedes explorar | Accesos |
+| Panel | Version | What to explore | Links |
 |---|---|---|---|
-| **Aplanar la Tierra** | **V2.2** | La representación de la Tierra y las diferencias entre proyecciones cartográficas. | [Abrir panel](https://dlopezjurado.github.io/paneles/aplanar-la-tierra/) · [Ficha y compartir](https://dlopezjurado.github.io/compartir-aplanar.html) · [HTML autónomo](https://dlopezjurado.github.io/descargas/aplanar-la-tierra.html) |
-| **Conversor de ángulos** | **V1.1** | Grados, gones y radianes; criterios matemático y topográfico; razones trigonométricas, coordenadas y replanteo. | [Abrir panel](https://dlopezjurado.github.io/paneles/conversor-angular/) · [Ficha y compartir](https://dlopezjurado.github.io/paneles/conversor-angular.html) · [HTML autónomo](https://dlopezjurado.github.io/descargas/conversor-angular.html) |
+| **Aplanar la Tierra** | **V2.2** | How we represent the Earth and what changes between map projections. | [Open panel](https://dlopezjurado.github.io/paneles/aplanar-la-tierra/) · [Details and sharing](https://dlopezjurado.github.io/compartir-aplanar.html) · [Standalone HTML](https://dlopezjurado.github.io/descargas/aplanar-la-tierra.html) |
+| **Conversor de ángulos** | **V1.1** | Degrees, gons, and radians. Mathematical and surveying conventions, trigonometric functions, coordinates, and setting out. | [Open panel](https://dlopezjurado.github.io/paneles/conversor-angular/) · [Details and sharing](https://dlopezjurado.github.io/paneles/conversor-angular.html) · [Standalone HTML](https://dlopezjurado.github.io/descargas/conversor-angular.html) |
 
-Las versiones nuevas mantienen la dirección del panel. Esta tabla se revisa al publicar o actualizar un experimento.
+Updates keep each panel at the same address. This table is updated whenever an experiment is published or revised.
 
-<a id="construido-con"></a>
-## 🧰 Construido con · Built with
+## Built with
 
-[![HTML5 · ESTRUCTURA](readme-html.svg)](https://developer.mozilla.org/es/docs/Web/HTML)
-[![CSS3 · PRESENTACIÓN](readme-css.svg)](https://developer.mozilla.org/es/docs/Web/CSS)
-[![JAVASCRIPT · INTERACCIÓN](readme-js.svg)](https://developer.mozilla.org/es/docs/Web/JavaScript)
-[![THREE.JS · ESCENAS 3D](readme-three.svg)](https://threejs.org/)
-[![WEBGL · GRÁFICOS](readme-webgl.svg)](https://developer.mozilla.org/es/docs/Web/API/WebGL_API)
-[![VANTA.JS · FONDOS](readme-vanta.svg)](https://www.vantajs.com/)
-[![GITHUB PAGES · PUBLICACIÓN](readme-pages.svg)](https://pages.github.com/)
+- **[HTML](https://developer.mozilla.org/en-US/docs/Web/HTML), [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS), and [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)** for structure, presentation, and interaction.
+- **[Three.js](https://threejs.org/) and [WebGL](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API)** for the experiments that use 3D graphics.
+- **[Vanta.js](https://www.vantajs.com/)** for animated backgrounds in selected parts of the site.
+- **[GitHub Pages](https://pages.github.com/)** to publish the website.
 
-- **HTML, CSS y JavaScript:** estructura, presentación e interacción.
-- **Three.js y WebGL:** representación 3D donde el experimento la necesita.
-- **Vanta.js:** fondos animados en zonas concretas del sitio.
-- **GitHub Pages:** publicación de la web.
+Each panel uses the libraries it needs. Third-party data, images, and tools are credited in the relevant resource.
 
-Cada panel utiliza los recursos que necesita; no todos dependen de las mismas bibliotecas. Los datos, imágenes y herramientas de terceros se acreditan dentro del propio recurso.
+## Getting started
 
-<a id="primeros-pasos"></a>
-## 🚀 Primeros pasos
+### Requirements
 
-### Requisitos
+Use a modern browser. For 3D scenes, the browser and device need WebGL support. Visiting the website or using its external services requires an Internet connection. The downloadable editions contain the panel assets.
 
-Un navegador moderno. Para las escenas 3D, el navegador y el dispositivo deben permitir gráficos WebGL. La conexión es necesaria para visitar la web y sus servicios externos; las ediciones descargables incluyen los recursos del panel.
+### Installation
 
-### Instalación
+You can open a panel from the website or save its HTML file to use on your computer. There is no app to install, account to create, or command to run.
 
-**No necesitas instalar una aplicación, crear una cuenta ni ejecutar comandos para utilizar los paneles.** Puedes abrirlos desde la web o guardar su archivo HTML para usarlo en tu equipo.
+## How to use the panels
 
-<a id="uso"></a>
-## 🖱️ Uso
+1. Choose an experiment and select **Abrir panel** (Open panel).
+2. Try the controls and explore the help. In some panels, holding the pointer over a control opens an expanded visual explanation.
+3. Open **Autoría y fuentes** (Author and sources) for the version, credits, and terms of use.
+4. Visit the experiment’s detail page for more information and its discussion.
 
-1. Elige un experimento y pulsa **Abrir panel**.
-2. Explora sus controles y consulta las ayudas. Algunos paneles incluyen explicaciones gráficas que se amplían al mantener el cursor.
-3. Abre **Autoría y fuentes** para consultar la versión, créditos y condiciones de uso.
-4. Desde su ficha puedes conocer los detalles y acceder a su espacio de comentarios.
+The panels are designed primarily for desktop and classroom use. Layout and controls on phones vary by experiment.
 
-Los paneles están pensados principalmente para ordenador y uso docente. La distribución y las posibilidades en móvil dependen de cada experimento: no todos ofrecen el mismo espacio de trabajo.
+## Downloads and offline use
 
-[Volver arriba ↑](#laboratorio-de-daniel-lópez-jurado)
-
-<a id="descargas"></a>
-## 📥 Descargas y uso sin conexión
-
-| Archivo | Enlace |
+| File | Link |
 |---|---|
-| Aplanar la Tierra · HTML autónomo | [aplanar-la-tierra.html](https://dlopezjurado.github.io/descargas/aplanar-la-tierra.html) |
-| Conversor de ángulos · HTML autónomo | [conversor-angular.html](https://dlopezjurado.github.io/descargas/conversor-angular.html) |
+| Aplanar la Tierra · standalone HTML | [aplanar-la-tierra.html](https://dlopezjurado.github.io/descargas/aplanar-la-tierra.html) |
+| Conversor de ángulos · standalone HTML | [conversor-angular.html](https://dlopezjurado.github.io/descargas/conversor-angular.html) |
 
-Las ediciones descargables se distribuyen como **un único archivo HTML**, con código, estilos, recursos gráficos, marca y créditos incrustados. No necesitan una carpeta de imágenes al lado.
+Each standalone HTML file contains the code, styles, graphics, branding, and credits. Open the link and save the file. If your browser displays it as a page, use **Save as** and keep the `.html` extension. You can then open it directly in a compatible browser.
 
-Abre el enlace y guarda el archivo en tu equipo. Si el navegador lo muestra como una página, utiliza **Guardar como** y conserva la extensión `.html`. Después podrás abrirlo directamente en un navegador compatible.
+Website links, comments, subscriptions, and other external services require Internet access. 3D rendering also depends on your browser and device.
 
-Los enlaces a la web, los comentarios, la suscripción y otros servicios externos requieren Internet. La representación 3D depende también de las capacidades gráficas del navegador y del dispositivo.
+## Website structure
 
-<a id="estructura"></a>
-## 🗂️ Estructura de la web
+- **Inicio** (Home) introduces the site and links to its main areas.
+- **Laboratorio** (Lab) lists the experiments and their detail pages.
+- **Otras miradas** (Other perspectives) is a growing space for notebooks, resources, apps, photography, and travel.
+- **Suscripción** (Subscribe) offers updates about new experiments.
+- **Descargas** (Downloads) contains standalone HTML editions.
 
-- **Inicio:** presentación y acceso a los espacios de la web.
-- **Laboratorio:** catálogo de experimentos y sus fichas.
-- **Otras miradas:** espacio en crecimiento para cuadernos, recursos, aplicaciones, fotografía y viajes.
-- **Suscripción:** avisos de nuevos experimentos.
-- **Descargas:** versiones HTML autónomas.
+## Roadmap
 
-<a id="roadmap"></a>
-## 🧭 Hoja de ruta · Roadmap
+- [x] Publish Aplanar la Tierra and Conversor de ángulos.
+- [x] Prepare standalone HTML editions with branding and credits.
+- [x] Add coordinates and setting out to Conversor de ángulos V1.1.
+- [ ] Make the catalogue and download links consistent across detail pages.
+- [ ] Add experiments after review and approval.
+- [ ] Expand the site with notebooks, resources, images, and routes.
+- [ ] Streamline the process for publishing new work.
 
-- [x] Publicar Aplanar la Tierra y el Conversor de ángulos.
-- [x] Preparar sus versiones HTML autónomas con marca y créditos incluidos.
-- [x] Incorporar coordenadas y replanteo al Conversor V1.1.
-- [ ] Completar la coherencia del catálogo y los accesos de descarga en las fichas.
-- [ ] Incorporar nuevos experimentos cuando estén revisados y aprobados.
-- [ ] Ampliar la web con cuadernos, recursos, imágenes y recorridos.
-- [ ] Simplificar el proceso para publicar nuevos contenidos.
+These are areas of work. I’ll announce new panels when they’re ready.
 
-Esta lista refleja líneas de trabajo, no fechas de entrega. Los próximos paneles se anunciarán cuando estén preparados para ello.
+## Feedback and suggestions
 
-<a id="comentarios"></a>
-## 💬 Comentarios y propuestas
+Each experiment’s detail page links to its discussion. You can also use [GitHub Discussions](https://github.com/dlopezjurado/dlopezjurado.github.io/discussions).
 
-Las fichas dan acceso al espacio de comentarios de cada experimento. También puedes utilizar [Discussions](https://github.com/dlopezjurado/dlopezjurado.github.io/discussions).
+If you find a problem, tell me which panel you used, your device and browser, and how to reproduce it. If you have an idea, I’d love to know when you would use it. That context helps me improve the tools.
 
-Si encuentras un error, indica **panel, dispositivo, navegador y pasos para reproducirlo**. Si tienes una idea, cuéntame para qué situación te resultaría útil: el contexto ayuda mucho a mejorar estos recursos.
+## Author, sources, and licence
 
-<a id="licencia"></a>
-## ⚖️ Autoría, fuentes y licencia
+**Daniel López Jurado · Author and project lead.**
 
-**Daniel López Jurado · Autoría y dirección del proyecto.**
+Original panel content and code are identified as [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). This allows sharing and adaptation with attribution for non-commercial use under the same licence. Check each file’s notices for the exact scope.
 
-[![PANELES · CC BY-NC-SA 4.0](readme-license.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+Third-party libraries, data, images, and other assets retain their own licences and attribution requirements. The logo, signature, and personal brand are excluded from the reuse permission. A single licence does not cover every file in this repository.
 
-Los contenidos y el código propios de los paneles se identifican bajo **CC BY-NC-SA 4.0**: reconocimiento de autoría, uso no comercial y adaptaciones bajo la misma licencia. Consulta los avisos de cada archivo para conocer su alcance.
+I use AI tools in development and review the results myself. Each panel explains the simplifications and limits of the teaching tool.
 
-Las bibliotecas, datos, imágenes y otros recursos de terceros conservan sus licencias y atribuciones. El logo, la firma y la marca personal están excluidos del permiso de reutilización del contenido. Este README no amplía los permisos de esos recursos ni establece una licencia única para todos los archivos del repositorio.
+## Contact
 
-Los proyectos se desarrollan con asistencia de IA y revisión del autor. Son herramientas didácticas: sus simplificaciones y límites se explican en cada panel.
+[Contact](https://dlopezjurado.github.io/#contacto) · [LinkedIn](https://www.linkedin.com/in/daniellopezjurado/) · [Instagram](https://www.instagram.com/dlopezjurado.lab/) · [X](https://x.com/FotoDaniMoto)
 
-<a id="contacto"></a>
-## 🤝 Contacto
+[Get updates](https://dlopezjurado.github.io/avisos.html) · [Authorship and permissions](https://dlopezjurado.github.io/permisos.html)
 
-[![CONTACTO · CONVERSEMOS](readme-contacto.svg)](https://dlopezjurado.github.io/#contacto)
-[![LINKEDIN · DANIEL](readme-linkedin.svg)](https://www.linkedin.com/in/daniellopezjurado/)
-[![INSTAGRAM · IMAGEN Y VIAJES](readme-instagram.svg)](https://www.instagram.com/dlopezjurado.lab/)
-[![X · FOTODANIMOTO](readme-x.svg)](https://x.com/FotoDaniMoto)
-
-[Recibir avisos de nuevos experimentos](https://dlopezjurado.github.io/avisos.html) · [Autoría y permisos](https://dlopezjurado.github.io/permisos.html)
-
-[Volver arriba ↑](#laboratorio-de-daniel-lópez-jurado)
+[Back to top](#daniel-lópez-jurados-lab)
