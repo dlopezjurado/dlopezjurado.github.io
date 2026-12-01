@@ -10,7 +10,6 @@
 
 .site-footer .profile-links {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   gap: .55rem;
   justify-content: flex-end;
@@ -94,8 +93,11 @@
 .thematic-spaces h2 { margin: .45rem 0 .35rem; }
 .thematic-spaces p { margin: 0 0 .75rem; }
 
-@media (max-width: 720px) {
+@media (max-width: 900px) {
   .site-footer .footer-top { grid-template-columns: minmax(0, 1fr); gap: 1.15rem; }
+}
+
+@media (max-width: 900px) and (orientation: portrait), (max-width: 520px) {
   .site-footer .profile-links {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
